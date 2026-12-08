@@ -1,0 +1,12 @@
+{
+  "name": "mesto-ad",
+  "version": "1.0.0",
+  "description": "Mesto project",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^5.4.5"
+  }
+}
